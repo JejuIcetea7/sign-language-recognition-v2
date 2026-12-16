@@ -61,7 +61,27 @@
 <br>
 
 ## 추론 파이프라인  
-도식
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"fontFamily": "Pretendard, sans-serif", "fontSize": "14px", "lineColor": "#A5B4CB"}, "flowchart": {"curve": "basis", "nodeSpacing": 30, "rankSpacing": 40, "padding": 16}}}%%
+
+flowchart LR
+    A("<b>영상 업로드</b><br/>FastAPI /predict")
+
+    subgraph S["특징 추출 · 읽기와 처리 동시 진행"]
+        direction LR
+        B("<b>프레임 읽기</b><br/>OpenCV<br/>24프레임 순차 읽기")
+        C("<b>키포인트 검출 및<br/>거리 계산</b><br/>MediaPipe<br/>양손 각 11개 → 거리 111개")
+        B --> C
+    end
+
+    D("<b>GRU 분류</b><br/>입력 24 × 111<br/>22개 단어 중 1개 예측")
+    E("<b>결과 반환</b><br/>예측 단어 (JSON)")
+
+    A --> S --> D --> E
+
+    classDef default fill:#E8EEF7,stroke:#A5B4CB,stroke-width:1.2px,color:#334155
+    style S fill:#F6F8FC,stroke:#CBD5E5,color:#64748B
+```
 
 ## 결과  
 
