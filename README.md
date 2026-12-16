@@ -70,7 +70,7 @@ flowchart LR
     subgraph S["특징 추출 · 읽기와 처리 동시 진행"]
         direction LR
         B("<b>프레임 읽기</b><br/>OpenCV<br/>24프레임 순차 읽기")
-        C("<b>키포인트 검출 및<br/>거리 계산</b><br/>MediaPipe<br/>양손 각 11개 키포인트→ <br>거리 111개<br/>")
+        C("<b>키포인트 검출 및<br/>거리 계산</b><br/>MediaPipe<br/>양손 각 11개 검출→ <br>거리 111개<br/>")
         B --> C
     end
 
