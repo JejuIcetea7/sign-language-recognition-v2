@@ -3,6 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 *.zip
 *.mp4
+!test/data/*.mp4
 /data/
 /outputs/
 /legacy/
