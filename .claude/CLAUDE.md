@@ -51,7 +51,7 @@
 ## ADR 문서 작성 규칙  
 - 파일은 `docs/adr/NNNN-제목.md`이고, 제목은 `# NNNN 한국어 제목`으로 쓴다.
 - 항목은 영어로 순서대로 `Status`, `Context`, `Decision`, `Consequences`를 쓴다.
-- `Status`는 `Proposed`, `Accepted` 의 상태를 가진다.
+- `Status`는 `Proposed`, `Accepted`, `Superseded`(다른 ADR로 대체됨) 의 상태를 가진다. `Superseded`는 `Superseded by [NNNN](NNNN-...md)`처럼 대체한 ADR을 링크한다.
 - `Context`에는 해당 결정의 필요와 근거 실험 링크를 쓴다. 실험은 `[실험 0008](../experiments/0008-...md)`처럼 링크로 연결한다.
 - `Decision`에는 무엇을 하기로 했는지 쓴다. 근거가 필요하면 `Decision`에 간결하게 정리한다.
 - `Consequences`에는 결정의 영향을 불릿으로 쓴다. 좋은 점뿐 아니라 한계와 부작용도 쓴다.

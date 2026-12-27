@@ -1,7 +1,7 @@
 # 0004 평가에서 같은 사람의 영상이 학습과 시험에 섞이는 문제
 
 ## Status  
-Proposed  
+Superseded by [0008](0008-person-level-eval-as-standard.md)  
 
 
 ## Context  
