@@ -1,0 +1,12 @@
+# 전부 제외
+*
+
+# 필요한 것만 다시 포함
+!requirements.txt
+!src/
+!outputs_container/models/gru_24f.joblib
+!outputs_container/models/hand_landmarker.task
+
+# 포함한 폴더 안에서도 다시 제외
+**/__pycache__
+**/.ipynb_checkpoints
