@@ -5,6 +5,8 @@ FROM python:3.12-slim
 WORKDIR /app
 
 ENV PYTHONUNBUFFERED=1
+# MediaPipe(C++)의 INFO·WARNING 출력을 끄고 ERROR만 남김
+ENV GLOG_minloglevel=2
 
 COPY requirements.txt .
 
@@ -24,4 +26,5 @@ COPY outputs_container/models/gru_24f.joblib outputs_container/models/hand_landm
 
 EXPOSE 8000
 
-CMD ["python", "-m", "uvicorn", "--app-dir", "src", "server:app", "--host", "0.0.0.0", "--port", "8000"]
+# 접속 로그는 server.py의 요청 요약 줄로 대신하므로 끔
+CMD ["python", "-m", "uvicorn", "--app-dir", "src", "server:app", "--host", "0.0.0.0", "--port", "8000", "--no-access-log"]
