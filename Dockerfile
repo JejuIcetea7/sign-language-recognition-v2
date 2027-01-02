@@ -5,8 +5,6 @@ FROM python:3.12-slim
 WORKDIR /app
 
 ENV PYTHONUNBUFFERED=1
-# MediaPipe(C++)의 INFO·WARNING 출력을 끄고 ERROR만 남김
-ENV GLOG_minloglevel=2
 
 COPY requirements.txt .
 
